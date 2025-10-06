@@ -1,5 +1,6 @@
 Make a steel ball balance on the center(ish) of the board using PID(proportional, integrative, and derivative) control and pure spunk.
 She's a little slow mostly due to servo motors bugging out near the midpoints of the board, but the ball gets there each time! 
+
 Demo video of working board: https://drive.google.com/file/d/1MXpEEHughH0WjXQ7GmnoXIYcvHjWhBBS/view?usp=sharing 
 
 Using the Microchip dsPIC Microcontroller (dsPIC33FJ256MC710) and the Amazing Ball System by Dr. Mancuso, done as a part of CS654 in Boston University.
